@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-// Package lexer implements the lexer used bye the BadWolf query language.
+// Package lexer implements the lexer used by the BadWolf query language.
 // The lexer is loosely written after the parser model described by Rob Pike
 // in his presentation "Lexical Scanning in Go". Slides can be found at
 // http://cuddle.googlecode.com/hg/talk/lex.html#landing-slide.
